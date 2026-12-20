@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Resmi - Pelaporan Hasil Belajar SDN Sukamulya</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#1E3A5F',
+                            dark: '#142842',
+                            light: '#2B5082'
+                        },
+                        gold: {
+                            DEFAULT: '#E6A919',
+                            light: '#FDF6E3',
+                            border: '#EED286'
+                        },
+                        cream: '#F9F9F6'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Halus dan profesional untuk animasi masuk */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-up {
+            opacity: 0;
+            animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.5s; }
+
+        /* Latar belakang pola titik halus */
+        .bg-pattern {
+            background-color: #EFEFE9;
+            background-image: radial-gradient(#1E3A5F 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0;
+        }
+
+        /* Styling khusus untuk cetak (Print-Friendly) */
+        @media print {
+            body {
+                background: #ffffff !important;
+                padding: 0 !important;
+            }
+            .bg-pattern {
+                background: none !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-card {
+                box-shadow: none !important;
+                border: 1px solid #d1d5db !important;
+                max-width: 100% !important;
+                margin: 0 !important;
+                border-radius: 0 !important;
+            }
+            .animate-fade-up {
+                opacity: 1 !important;
+                transform: none !important;
+                animation: none !important;
+            }
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-pattern font-sans text-slate-800 antialiased min-h-screen py-6 px-3 sm:py-10 sm:px-6">
+
+    <!-- Container Utama Undangan (Mobile-First, Maksimal lebar nyaman dibaca) -->
+    <main class="print-card max-w-xl mx-auto bg-cream rounded-2xl shadow-2xl overflow-hidden border border-slate-200/80 relative">
+        
+        <!-- Aksen Garis Atas Emas -->
+        <div class="h-2 bg-gradient-to-r from-navy via-gold to-navy"></div>
+
+        <!-- 1. HEADER ELEGAN -->
+        <header class="bg-navy text-white px-6 py-10 sm:px-10 sm:py-12 text-center relative overflow-hidden">
+            <!-- Dekorasi Lingkaran Transparan -->
+            <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-gold/10 blur-2xl pointer-events-none"></div>
+            <div class="absolute -bottom-16 -left-16 w-48 h-48 rounded-full bg-white/5 blur-2xl pointer-events-none"></div>
+
+            <!-- Ikon Pendidikan / Topi Toga Minimalis (Inline SVG) -->
+            <div class="animate-fade-up inline-flex items-center justify-center w-14 h-14 rounded-full bg-white/10 border border-gold/40 mb-5 text-gold shadow-inner">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14v7"/>
+                </svg>
+            </div>
+
+            <!-- Badge / Label -->
+            <div class="animate-fade-up delay-100 mb-4">
+                <span class="inline-block px-4 py-1.5 rounded-full text-xs font-bold tracking-[0.2em] uppercase bg-gold/20 text-gold border border-gold/50">
+                    Undangan Resmi
+                </span>
+            </div>
+
+            <!-- Judul & Subjudul -->
+            <h1 class="animate-fade-up delay-100 font-serif text-2xl sm:text-3xl font-bold leading-tight tracking-tight text-white mb-2">
+                Pelaporan Hasil Kegiatan Belajar Mengajar
+            </h1>
+            <p class="animate-fade-up delay-200 font-serif italic text-gold-border text-base sm:text-lg mb-5">
+                Semester Ganjil Tahun Ajaran 2026/2027
+            </p>
+
+            <!-- Divider Kecil -->
+            <div class="animate-fade-up delay-200 flex items-center justify-center gap-3 mb-4">
+                <span class="h-px w-10 bg-gold/50"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                <span class="h-px w-10 bg-gold/50"></span>
+            </div>
+
+            <!-- Nama Sekolah -->
+            <h2 class="animate-fade-up delay-200 text-sm sm:text-base font-bold tracking-[0.25em] uppercase text-white/95">
+                SDN SUKAMULYA
+            </h2>
+        </header>
+
+        <!-- Isi Konten Utama -->
+        <div class="px-6 py-8 sm:px-10 sm:py-10 space-y-8">
+
+            <!-- 2. SALAM PEMBUKA -->
+            <section class="animate-fade-up delay-200 text-center space-y-3">
+                <p class="font-serif font-semibold text-navy text-lg sm:text-xl leading-snug">
+                    Assalamu’alaikum Warahmatullahi Wabarakatuh
+                </p>
+                <p class="text-xs sm:text-sm text-slate-500 italic">
+                    Salam sejahtera bagi kita semua.
+                </p>
+                <div class="pt-2 text-sm sm:text-[15px] text-slate-700 leading-relaxed text-justify sm:text-center">
+                    <p class="mb-2 font-semibold text-navy">Dengan hormat,</p>
+                    <p>
+                        Sehubungan dengan telah berakhirnya rangkaian kegiatan belajar mengajar Semester Ganjil Tahun Ajaran 2026/2027, kami mengundang Bapak/Ibu Orang Tua/Wali Murid untuk hadir dalam acara <strong class="text-navy">Pembagian Laporan Hasil Belajar (Rapor)</strong> yang akan dilaksanakan pada:
+                    </p>
+                </div>
+            </section>
+
+            <!-- 3. KARTU INFORMASI JADWAL ACARA -->
+            <section class="animate-fade-up delay-300 bg-white rounded-2xl border border-slate-200/90 shadow-sm overflow-hidden">
+                <div class="bg-navy/5 border-b border-slate-200/70 px-5 py-3 flex items-center gap-2">
+                    <svg class="w-4 h-4 text-navy" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                    </svg>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-navy">Rincian Jadwal Acara</h3>
+                </div>
+                
+                <div class="p-5 sm:p-6 space-y-4">
+                    <!-- Hari / Tanggal -->
+                    <div class="flex items-start gap-3.5">
+                        <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center shadow-sm">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-wide text-slate-400">Hari / Tanggal</p>
+                            <p class="text-sm sm:text-base font-bold text-navy">Selasa, 22 Desember 2026</p>
+                        </div>
+                    </div>
+
+                    <!-- Waktu -->
+                    <div class="flex items-start gap-3.5">
+                        <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center shadow-sm">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-wide text-slate-400">Waktu</p>
+                            <p class="text-sm sm:text-base font-bold text-navy">Pukul 08.30 WIB – Selesai</p>
+                        </div>
+                    </div>
+
+                    <!-- Tempat -->
+                    <div class="flex items-start gap-3.5">
+                        <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center shadow-sm">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-wide text-slate-400">Tempat</p>
+                            <p class="text-sm sm:text-base font-bold text-navy">Ruang Kelas masing-masing, SDN Sukamulya</p>
+                        </div>
+                    </div>
+
+                    <!-- Agenda -->
+                    <div class="flex items-start gap-3.5">
+                        <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center shadow-sm">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-wide text-slate-400">Agenda</p>
+                            <p class="text-sm sm:text-base font-semibold text-slate-800">Pengambilan Rapor & Konsultasi Perkembangan Peserta Didik</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. HITUNG MUNDUR (COUNTDOWN TIMER) REAL-TIME -->
+            <section class="no-print animate-fade-up delay-300 text-center">
+                <p class="text-xs font-bold uppercase tracking-widest text-navy/70 mb-3">
+                    Menuju Waktu Pelaksanaan
+                </p>
+                <div id="countdown" class="grid grid-cols-4 gap-2 sm:gap-3">
+                    <div class="bg-navy text-white rounded-xl py-3 px-2 shadow-sm border-b-4 border-gold">
+                        <span id="days" class="block font-serif text-xl sm:text-2xl font-bold leading-none">00</span>
+                        <span class="block text-[10px] sm:text-xs uppercase tracking-wider text-gold-border mt-1">Hari</span>
+                    </div>
+                    <div class="bg-navy text-white rounded-xl py-3 px-2 shadow-sm border-b-4 border-gold">
+                        <span id="hours" class="block font-serif text-xl sm:text-2xl font-bold leading-none">00</span>
+                        <span class="block text-[10px] sm:text-xs uppercase tracking-wider text-gold-border mt-1">Jam</span>
+                    </div>
+                    <div class="bg-navy text-white rounded-xl py-3 px-2 shadow-sm border-b-4 border-gold">
+                        <span id="minutes" class="block font-serif text-xl sm:text-2xl font-bold leading-none">00</span>
+                        <span class="block text-[10px] sm:text-xs uppercase tracking-wider text-gold-border mt-1">Menit</span>
+                    </div>
+                    <div class="bg-navy text-white rounded-xl py-3 px-2 shadow-sm border-b-4 border-gold">
+                        <span id="seconds" class="block font-serif text-xl sm:text-2xl font-bold leading-none">00</span>
+                        <span class="block text-[10px] sm:text-xs uppercase tracking-wider text-gold-border mt-1">Detik</span>
+                    </div>
+                </div>
+                <p id="countdown-message" class="hidden text-sm font-semibold text-navy bg-gold-light border border-gold-border rounded-xl py-3 px-4 mt-2">
+                    Acara Pelaporan Hasil Belajar sedang berlangsung atau telah selesai.
+                </p>
+            </section>
+
+            <!-- 5. KOTAK IMBAUAN PENTING -->
+            <section class="animate-fade-up delay-400 bg-gold-light border-l-4 border-gold rounded-r-xl p-4 sm:p-5 shadow-sm flex items-start gap-3.5">
+                <div class="flex-shrink-0 text-gold mt-0.5">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h4 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-navy mb-1">
+                        Catatan Penting
+                    </h4>
+                    <p class="text-sm sm:text-[15px] text-slate-800 leading-relaxed">
+                        Rapor hanya dapat diambil dan dibawa oleh <strong class="text-navy underline decoration-gold decoration-2 underline-offset-2">orang tua atau wali siswa</strong>.
+                    </p>
+                </div>
+            </section>
+
+            <!-- 6. KOTAK INFORMASI JADWAL LIBUR SEMESTER GANJIL -->
+            <section class="animate-fade-up delay-400 bg-white rounded-2xl border border-navy/15 p-5 sm:p-6 shadow-sm">
+                <div class="flex items-center gap-2.5 mb-3.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+                    <h3 class="text-sm sm:text-base font-bold text-navy font-serif">
+                        Informasi Libur Semester Ganjil
+                    </h3>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                    <div class="bg-cream rounded-xl p-3.5 border border-slate-200/80">
+                        <p class="text-xs font-semibold uppercase tracking-wide text-slate-400 mb-1">Masa Libur</p>
+                        <p class="font-semibold text-slate-800">Rabu, 23 Desember 2026 s.d. Minggu, 10 Januari 2027</p>
+                    </div>
+                    <div class="bg-navy/5 rounded-xl p-3.5 border border-navy/10">
+                        <p class="text-xs font-semibold uppercase tracking-wide text-navy/70 mb-1">Masuk Kembali</p>
+                        <p class="font-bold text-navy text-base">Senin, 11 Januari 2027</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. TOMBOL INTERAKTIF (Tidak ikut tercetak) -->
+            <section class="no-print animate-fade-up delay-500 pt-1">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <!-- Simpan ke Kalender (.ics) -->
+                    <button id="btn-calendar" type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-navy hover:bg-navy-light active:scale-[0.99] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg cursor-pointer">
+                        <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                        </svg>
+                        <span>Simpan ke Kalender</span>
+                    </button>
+
+                    <!-- Salin Teks Undangan WhatsApp -->
+                    <button id="btn-copy" type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white hover:bg-gold-light active:scale-[0.99] text-navy border-2 border-navy/20 hover:border-gold font-semibold text-sm transition-all shadow-sm cursor-pointer">
+                        <svg class="w-4 h-4 text-navy" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/>
+                        </svg>
+                        <span>Salin Teks Undangan</span>
+                    </button>
+                </div>
+
+                <!-- Tombol Cetak / Simpan PDF -->
+                <button id="btn-print" type="button" class="mt-3 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 font-medium text-xs sm:text-sm transition-colors cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+                    </svg>
+                    <span>Cetak / Unduh Tampilan (PDF)</span>
+                </button>
+            </section>
+
+            <!-- Divider -->
+            <hr class="border-slate-200/90">
+
+            <!-- 8. PENUTUP & TANDA TANGAN -->
+            <footer class="animate-fade-up delay-500 text-center space-y-5">
+                <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed">
+                    Mengingat pentingnya acara ini bagi perkembangan putra/putri kita, kami sangat mengharapkan kehadiran Bapak/Ibu tepat pada waktunya. Atas perhatian dan kerja sama yang baik, kami ucapkan terima kasih.
+                </p>
+                <p class="font-serif font-semibold text-navy text-base sm:text-lg">
+                    Wassalamu’alaikum Warahmatullahi Wabarakatuh.
+                </p>
+
+                <!-- Blok Tanda Tangan -->
+                <div class="pt-4 inline-block text-center">
+                    <p class="text-xs sm:text-sm text-slate-500">Hormat kami,</p>
+                    <p class="text-sm sm:text-base font-bold text-navy mt-0.5">Kepala SDN Sukamulya</p>
+                    
+                    <!-- Ruang Tanda Tangan Visual -->
+                    <div class="h-14 flex items-center justify-center">
+                        <span class="block w-24 h-px bg-slate-300/70"></span>
+                    </div>
+
+                    <p class="font-serif font-bold text-navy text-base sm:text-lg tracking-wide underline decoration-gold decoration-2 underline-offset-4">
+                        Heru Padilatul Anwar, M.Pd.I.
+                    </p>
+                </div>
+            </footer>
+
+        </div>
+
+        <!-- Footer Bawah Kartu -->
+        <div class="bg-navy text-white/75 text-[11px] text-center py-3 px-4">
+            SDN Sukamulya &bull; Tahun Ajaran 2026/2027
+        </div>
+    </main>
+
+    <!-- Toast Notification (Pengganti alert) -->
+    <div id="toast" class="no-print fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform translate-y-4">
+        <div class="bg-navy text-white px-5 py-3 rounded-full shadow-xl border border-gold/50 flex items-center gap-2.5 text-sm font-medium whitespace-nowrap">
+            <svg class="w-4 h-4 text-gold flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+            </svg>
+            <span id="toast-message">Berhasil!</span>
+        </div>
+    </div>
+
+    <!-- JavaScript Interaktif -->
+    <script>
+        (function() {
+            // === 1. FITUR HITUNG MUNDUR (COUNTDOWN TIMER) ===
+            // Target: Selasa, 22 Desember 2026 pukul 08:30:00 WIB (UTC+7)
+            const targetDate = new Date('2026-12-22T08:30:00+07:00').getTime();
+
+            const elDays = document.getElementById('days');
+            const elHours = document.getElementById('hours');
+            const elMinutes = document.getElementById('minutes');
+            const elSeconds = document.getElementById('seconds');
+            const elCountdown = document.getElementById('countdown');
+            const elMessage = document.getElementById('countdown-message');
+
+            function updateCountdown() {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+
+                if (distance <= 0) {
+                    elCountdown.classList.add('hidden');
+                    elMessage.classList.remove('hidden');
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                elDays.textContent = String(days).padStart(2, '0');
+                elHours.textContent = String(hours).padStart(2, '0');
+                elMinutes.textContent = String(minutes).padStart(2, '0');
+                elSeconds.textContent = String(seconds).padStart(2, '0');
+            }
+
+            // Jalankan langsung lalu perbarui setiap detik
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // === 2. NOTIFIKASI TOAST ===
+            let toastTimeout;
+            function showToast(message) {
+                const toast = document.getElementById('toast');
+                const toastMsg = document.getElementById('toast-message');
+                toastMsg.textContent = message;
+
+                clearTimeout(toastTimeout);
+                toast.classList.remove('opacity-0', 'translate-y-4');
+                toast.classList.add('opacity-100', 'translate-y-0');
+
+                toastTimeout = setTimeout(() => {
+                    toast.classList.remove('opacity-100', 'translate-y-0');
+                    toast.classList.add('opacity-0', 'translate-y-4');
+                }, 3000);
+            }
+
+            // === 3. FITUR SIMPAN KE KALENDER (.ics) ===
+            document.getElementById('btn-calendar').addEventListener('click', function() {
+                try {
+                    // Waktu dalam format UTC (08:30 WIB = 01:30 UTC, selesai perkiraan 11:30 WIB = 04:30 UTC)
+                    const icsContent = [
+                        'BEGIN:VCALENDAR',
+                        'VERSION:2.0',
+                        'PRODID:-//SDN Sukamulya//Undangan Rapor//ID',
+                        'CALSCALE:GREGORIAN',
+                        'METHOD:PUBLISH',
+                        'BEGIN:VEVENT',
+                        'UID:rapor-ganjil-2026@sdnsukamulya.sch.id',
+                        'DTSTAMP:20261219T100000Z',
+                        'DTSTART:20261222T013000Z',
+                        'DTEND:20261222T043000Z',
+                        'SUMMARY:Pelaporan Hasil Belajar (Pembagian Rapor) SDN Sukamulya',
+                        'DESCRIPTION:Pembagian Laporan Hasil Belajar (Rapor) Semester Ganjil TA 2026/2027 dan Konsultasi Perkembangan Peserta Didik.\\n\\nCatatan Penting: Rapor hanya dapat diambil dan dibawa oleh orang tua atau wali siswa.\\n\\nInfo Libur: 23 Des 2026 - 10 Jan 2027. Masuk kembali: Senin, 11 Jan 2027.',
+                        'LOCATION:Ruang Kelas masing-masing, SDN Sukamulya',
+                        'STATUS:CONFIRMED',
+                        'END:VEVENT',
+                        'END:VCALENDAR'
+                    ].join('\r\n');
+
+                    const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+                    const url = URL.createObjectURL(blob);
+                    const link = document.createElement('a');
+                    link.href = url;
+                    link.setAttribute('download', 'Undangan-Rapor-SDN-Sukamulya-2026.ics');
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                    URL.revokeObjectURL(url);
+
+                    showToast('File kalender (.ics) berhasil diunduh!');
+                } catch (err) {
+                    showToast('Maaf, gagal membuat file kalender.');
+                }
+            });
+
+            // === 4. FITUR SALIN TEKS UNDANGAN WHATSAPP ===
+            document.getElementById('btn-copy').addEventListener('click', function() {
+                const waText = `Assalamu’alaikum Warahmatullahi Wabarakatuh.
+Yth. Bapak/Ibu Orang Tua/Wali Murid SDN Sukamulya.
+
+Dengan hormat, kami mengundang Bapak/Ibu untuk hadir pada acara *Pelaporan Hasil Kegiatan Belajar Mengajar (Pembagian Rapor) Semester Ganjil TA 2026/2027* yang akan dilaksanakan pada:
+
+• Hari/Tanggal: Selasa, 22 Desember 2026
+• Waktu: Pukul 08.30 WIB – Selesai
+• Tempat: Ruang Kelas masing-masing, SDN Sukamulya
+• Agenda: Pengambilan Rapor & Konsultasi Perkembangan Peserta Didik
+
+*Catatan Penting:* Rapor hanya dapat diambil dan dibawa oleh orang tua atau wali siswa.
+
+*Informasi Libur Semester Ganjil:*
+• Masa Libur: Rabu, 23 Desember 2026 s.d. Minggu, 10 Januari 2027
+• Masuk Kembali: Senin, 11 Januari 2027
+
+Mohon hadir tepat waktu demi kelancaran acara. Atas perhatian dan kerja samanya, kami ucapkan terima kasih.
+Wassalamu’alaikum Warahmatullahi Wabarakatuh.
+
+Hormat kami,
+Kepala SDN Sukamulya
+*Heru Padilatul Anwar, M.Pd.I.*`;
+
+                // Gunakan document.execCommand('copy') agar kompatibel di iFrame & mobile
+                const textArea = document.createElement('textarea');
+                textArea.value = waText;
+                textArea.style.position = 'fixed';
+                textArea.style.left = '-9999px';
+                textArea.style.top = '0';
+                document.body.appendChild(textArea);
+                textArea.focus();
+                textArea.select();
+
+                try {
+                    const successful = document.execCommand('copy');
+                    if (successful) {
+                        showToast('Teks undangan berhasil disalin!');
+                    } else {
+                        showToast('Gagal menyalin teks.');
+                    }
+                } catch (err) {
+                    showToast('Browser tidak mendukung penyalinan otomatis.');
+                }
+
+                document.body.removeChild(textArea);
+            });
+
+            // === 5. FITUR CETAK / UNDUH PDF ===
+            document.getElementById('btn-print').addEventListener('click', function() {
+                window.print();
+            });
+        })();
+    </script>
+</body>
+</html>
